@@ -1,0 +1,20 @@
+{
+  "name": "course-waitlist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Enrollment and FIFO waitlist promotion for one course offering.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "node --test dist/test/course-waitlist.test.js",
+    "demo": "node example.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "7.0.2"
+  }
+}
